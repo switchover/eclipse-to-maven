@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-1.8">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/commons-lang-1.0.1.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/jakarta-regexp-1.4.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/logkit.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/ntis-common.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/tagish.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/xFormsXmlSaxLib.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/athena-titan-interface.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/avalon-framework.jar"/>
+	<classpathentry kind="lib" path="ntis/webapp/WEB-INF/lib/commons-logging.jar"/>
+	<classpathentry kind="lib" path="ntis/webapp/WEB-INF/lib/jstl.jar"/>
+	<classpathentry kind="lib" path="ntis/webapp/WEB-INF/lib/standard.jar"/>
+	<classpathentry kind="lib" path="ntis/webapp/WEB-INF/lib/struts.jar"/>
+	<classpathentry kind="lib" path="ntis/webapp/WEB-INF/lib/athena-aegis.jar"/>
+	<classpathentry kind="lib" path="ntis/webapp/WEB-INF/lib/commons-digester.jar"/>
+	<classpathentry kind="lib" path="ntis/webapp/WEB-INF/lib/commons-fileupload-1.0.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/messenger.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/PassNiApi.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/jxl.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/wsdl4j.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/stmr_is.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/stmr_agent.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/stmr_common.jar"/>
+	<classpathentry kind="lib" path="systemier/titan/lib/quartz.jar"/>
+	<classpathentry kind="lib" path="systemier/titan/apps/athena-titan-impl.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/xml-apis.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/athena-common.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/athena-pegasus-common.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/athena-syrinx-access-interface.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/athena-syrinx-common.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/athena-syrinx-user-interface.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/commons-codec-1.3.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/commons-httpclient-3.0.1.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/commons-logging.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/commons-logging-api.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/dom4j-1.4.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/g4c_ssoapi_1.0.0.1.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/gpkisecureweb.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/jdom.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/libgpkiapi_jni.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/log4j-1.2.13.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/messenger-config.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/odet40.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/portletAPI.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/stmr_config.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/stmr_ws.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/systemier-is-6.0.1.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/xercesImpl.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/mb.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/snt_qrcode.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/aria-common.jar"/>
+	<classpathentry kind="lib" path="systemier/titan/classes"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/SDB_API_1.5_RN01080002.jar"/>
+	<classpathentry kind="lib" path="ntis/APP-INF/lib/SDBFramework_1.0.0.1.jar"/>
+	<classpathentry kind="lib" path="jboss-j2ee-3.2.3.jar"/>
+	<classpathentry kind="lib" path="servlet-api-2.3.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

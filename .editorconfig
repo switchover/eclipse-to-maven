@@ -1,0 +1,17 @@
+# top-most EditorConfig file
+root = true
+
+# Unix-style newlines with a newline ending every file
+[*]
+end_of_line = lf
+insert_final_newline = true
+
+# Set default charset
+charset = utf-8
+
+# Remove any whitespace at the end of lines
+trim_trailing_whitespace = true
+
+[*.go]
+indent_style = tab
+indent_size = 8
