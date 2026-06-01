@@ -4,15 +4,16 @@ import (
 	"flag"
 	"fmt"
 	"os"
+	"path/filepath"
 
 	"eclipse-to-maven/classpath"
 	"eclipse-to-maven/pom"
 )
 
-const Version = "v0.1"
+const Version = "v0.2"
 
 func main() {
-	classpathFile, groupId, artifactId, output, ok := getCommandArgs()
+	classpathFile, groupId, artifactId, output, createJar, ok := getCommandArgs()
 	if !ok {
 		os.Exit(1)
 	}
@@ -35,7 +36,9 @@ func main() {
 		}
 	}
 
-	xml, err := pom.GetUpdatedPomXml(groupId, artifactId, libEntries)
+	projectDir := filepath.Dir(classpathFile)
+
+	xml, err := pom.GetUpdatedPomXml(projectDir, groupId, artifactId, libEntries, createJar)
 	if err != nil {
 		fmt.Printf("Error generating updated pom.xml: %s\n", err)
 		return
@@ -55,13 +58,14 @@ func main() {
 
 }
 
-func getCommandArgs() (classpath, groupId, artifactId, output string, ok bool) {
+func getCommandArgs() (classpath, groupId, artifactId, output string, createJar, ok bool) {
 	ver := flag.Bool("version", false, "Print version")
 
 	flag.StringVar(&classpath, "classpath", "", "Path to the Eclipse .classpath file")
 	flag.StringVar(&groupId, "groupId", "", "Maven artifact's groupId")
 	flag.StringVar(&artifactId, "artifactId", "", "Maven artifact's artifactId")
 	flag.StringVar(&output, "output", "pom.xml", "Output file path for the generated pom.xml (default: pom.xml)")
+	flag.BoolVar(&createJar, "createJar", false, "Create a jar file for each directory in the classpath (default: false)")
 
 	flag.Usage = func() {
 		flagSet := flag.CommandLine
